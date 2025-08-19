@@ -1,4 +1,4 @@
-# Currículo Digital - Ramon Honorato
+# Currículo - Ramon Honorato
 
 ## 🚀 Currículo Inovador para Vagas Remotas Globais
 
